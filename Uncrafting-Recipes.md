@@ -25,8 +25,8 @@
 
 * 1 Blue Ice -> 9 Packed Ice
 
-![image](LINK)
+![image] (LINK)
 
 * 1 Packed Ice -> 9 Ice
 
-![image](LINK)
+![image] (LINK)
