@@ -23,10 +23,10 @@
 
 ![image](https://i.imgur.com/L3qq4iA.png)
 
-* 1 Blue Ice -> 9 Packed Ice
+- 1 Blue Ice -> 9 Packed Ice
 
-![image] (LINK)
+![image](https://i.imgur.com/8JC03Xj.png)
 
-* 1 Packed Ice -> 9 Ice
+- 1 Packed Ice -> 9 Ice
 
-![image] (LINK)
+![image](https://i.imgur.com/VHBdwNO.png)
