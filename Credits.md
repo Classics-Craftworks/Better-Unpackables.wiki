@@ -11,5 +11,4 @@ Have your own ideas to improve Better Unpackables? [Let us know!](https://github
 
 ### Accepted Suggestions
 * babarsc
-   - [Wool to String recipe](https://github.com/Classic36-Media/Better-Craftables/issues/4)
-      - Formerly in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables/)
+   - [Wool to String recipe](https://github.com/Classic36-Media/Better-Unpackables/issues/1)
