@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Unpackables as of v1.1.0. 
+A list of everyone who has contributed to Better Unpackables as of v1.1.1. 
 
 Have your own ideas to improve Better Unpackables? [Let us know!](https://github.com/Classic36-Media/Better-Unpackables/issues/new/choose)
 
@@ -8,3 +8,8 @@ Have your own ideas to improve Better Unpackables? [Let us know!](https://github
 * [Vanilla Tweaks](https://vanillatweaks.net)
    - Unpackable Wool
    - Unpackable Ice
+
+### Accepted Suggestions
+* babarsc
+   - [Wool to String recipe](https://github.com/Classic36-Media/Better-Craftables/issues/4)
+      - Formerly in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables/)
