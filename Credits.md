@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Unpackables as of v1.1.1. 
+A list of everyone who has contributed to Better Unpackables as of v1.1.2. 
 
 Have your own ideas to improve Better Unpackables? [Let us know!](https://github.com/Classic36-Media/Better-Unpackables/issues/new/choose)
 
