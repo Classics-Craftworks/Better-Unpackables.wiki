@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v1.1.2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v1.2.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -30,3 +30,15 @@
 - 1 Packed Ice -> 9 Ice
 
 ![image](https://i.imgur.com/VHBdwNO.png)
+
+- 1 Brick Block -> 4 Bricks
+
+![image](https://i.imgur.com/cDszGl6.png)
+
+- 1 Nether Brick Block -> 4 Nether Bricks
+
+![image](https://i.imgur.com/pwzdd8B.png)
+
+- 1 Resin Brick Block -> 4 Resin Bricks
+
+![image](https://i.imgur.com/DoiR7cT.png)
