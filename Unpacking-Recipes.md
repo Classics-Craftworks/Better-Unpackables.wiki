@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v1.2.0-beta4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v1.2.0-beta5. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -46,3 +46,7 @@
 - 1 Clay Block -> 4 Clay Balls
 
 ![image](https://i.imgur.com/lJgRSVz.png)
+
+- 1 Quartz Block → 4 Nether Quartz
+
+![image](https://i.imgur.com/ycWim0G.png)
