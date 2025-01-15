@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v1.2.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v1.3.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -50,3 +50,27 @@
 - 1 Quartz Block → 4 Nether Quartz
 
 ![image](https://i.imgur.com/ycWim0G.png)
+
+- 1 Sandstone → 4 Sand
+
+![image](https://i.imgur.com/ecqMu7W.png)
+
+- 1 Cut Sandstone → 4 Sandstone
+
+![image](https://i.imgur.com/7WpcwtB.png)
+
+- 1 Chiseled Sandstone → 2 Sandstone Slabs
+
+![image](https://i.imgur.com/skAe2fm.png)
+
+- 1 Red Sandstone → 4 Red Sand
+
+![image](https://i.imgur.com/5qLMsmy.png)
+
+- 1 Cut Red Sandstone → 4 Red Sandstone
+
+![image](https://i.imgur.com/sD86r12.png)
+
+- 1 Chiseled Red Sandstone → 2 Red Sandstone Slabs
+
+![image](https://i.imgur.com/ENvt2jj.png)
