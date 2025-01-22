@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v1.3.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v1.3.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -63,6 +63,10 @@
 
 ![image](https://i.imgur.com/skAe2fm.png)
 
+- 1 Smooth Sandstone → 1 Sandstone
+
+![image](https://i.imgur.com/orxDxYu.png)
+
 - 1 Red Sandstone → 4 Red Sand
 
 ![image](https://i.imgur.com/5qLMsmy.png)
@@ -74,3 +78,7 @@
 - 1 Chiseled Red Sandstone → 2 Red Sandstone Slabs
 
 ![image](https://i.imgur.com/ENvt2jj.png)
+
+- 1 Smooth Red Sandstone → 1 Red Sandstone
+
+![image](https://i.imgur.com/m1223N7.png)
