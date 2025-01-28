@@ -4,7 +4,7 @@ Welcome to the Better Unpackables wiki!
 
 Here you can find a list of all recipes provided by the data pack & mod.
 
-* [Uncrafting Recipes](https://github.com/Classic36-Media/Better-Unpackables/wiki/Unpacking-Recipes)
+* [Unpacking Recipes](https://github.com/Classic36-Media/Better-Unpackables/wiki/Unpacking-Recipes)
 
 ## Versions
 
