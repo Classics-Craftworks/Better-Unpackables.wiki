@@ -17,3 +17,7 @@ Here you can find a list of all previous versions of the data pack & mod.
 Here you can find a list of everyone who has contributed to Better Unpackables.
 
 * [Credits](https://github.com/Classic36-Media/Better-Uncraftables/wiki/Credits)
+
+***
+
+###### Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
