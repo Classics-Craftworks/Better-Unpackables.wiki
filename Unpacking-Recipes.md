@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.0.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.1.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -94,3 +94,7 @@
 - 1 Large Fern → 2 Ferns
 
 ![image](https://i.imgur.com/yssRGUK.png)
+
+- 1 Melon → 4 Melon Slices
+
+![image](https://i.imgur.com/dDfhcAo.png)
