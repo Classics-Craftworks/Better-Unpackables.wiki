@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.1.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.1.0-beta4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -98,3 +98,7 @@
 - 1 Melon → 4 Melon Slices
 
 ![image](https://i.imgur.com/dDfhcAo.png)
+
+- 1 Honeycomb Block → 4 Honeycomb
+
+![image](https://i.imgur.com/foE6Luc.png)
