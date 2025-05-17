@@ -10,8 +10,8 @@ Have your own ideas to improve Better Unpackables? [Let us know!](https://github
    - Unpackable Ice
 
 ### Accepted Suggestions
-* babarsc
+* babarsc (GitHub)
    - [Wool to String recipe](https://github.com/Classic36-Media/Better-Unpackables/issues/1)
 
-* trzejos
+* trzejos (GitHub)
    - [Quartz Block to Nether Quartz recipe](https://github.com/Classic36-Media/Better-Unpackables/issues/2)
