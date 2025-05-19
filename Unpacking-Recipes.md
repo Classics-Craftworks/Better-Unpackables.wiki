@@ -18,45 +18,10 @@
 1 Nether Brick Block -> 4 Nether Bricks | ![image](https://i.imgur.com/pwzdd8B.png) | -
 1 Packed Ice -> 9 Ice | ![image](https://i.imgur.com/VHBdwNO.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
 1 Quartz Block → 4 Nether Quartz | ![image](https://i.imgur.com/ycWim0G.png) | Suggestion - [#2](https://github.com/Classic36-Media/Better-Unpackables/issues/2)
-
-* 9 Stone -> 9 Cobblestone
-
-![image](https://i.imgur.com/W0BsMUE.png)
-
-* 1 Wool -> 4 String
-	* Any wool colour works!
-
-![image](https://i.imgur.com/i2F1zMD.png)
-
-
-- 1 Resin Brick Block -> 4 Resin Bricks
-
-![image](https://i.imgur.com/DoiR7cT.png)
-
-- 1 Quartz Block → 4 Nether Quartz
-
-![image](https://i.imgur.com/ycWim0G.png)
-
-- 1 Sandstone → 4 Sand
-
-![image](https://i.imgur.com/ecqMu7W.png)
-
-- 1 Smooth Sandstone → 1 Sandstone
-
-![image](https://i.imgur.com/orxDxYu.png)
-
-- 1 Red Sandstone → 4 Red Sand
-
-![image](https://i.imgur.com/5qLMsmy.png)
-
-- 1 Smooth Red Sandstone → 1 Red Sandstone
-
-![image](https://i.imgur.com/m1223N7.png)
-
-- 1 Tall Grass → 2 Short Grass
-
-![image](https://i.imgur.com/jpfzJbz.png)
-
-- 1 Tall Dry Grass → 2 Short Dry Grass
-
-![image](https://i.imgur.com/fWgSbL2.png)
+1 Resin Brick Block -> 4 Resin Bricks | ![image](https://i.imgur.com/DoiR7cT.png) | -
+1 Sandstone → 4 Sand | ![image](https://i.imgur.com/ecqMu7W.png) | Also works with Red Sandstone
+1 Smooth Sandstone → 1 Sandstone | ![image](https://i.imgur.com/orxDxYu.png) | Also works with Smooth Red Sandstone
+9 Stone -> 9 Cobblestone | ![image](https://i.imgur.com/W0BsMUE.png) | -
+1 Tall Dry Grass → 2 Short Dry Grass | ![image](https://i.imgur.com/fWgSbL2.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables).
+1 Tall Grass → 2 Short Grass | ![image](https://i.imgur.com/jpfzJbz.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables).
+1 Wool → 4 String | ![image](https://i.imgur.com/i2F1zMD.png) | Any wool colour works! Suggestion - [#1](https://github.com/Classic36-Media/Better-Unpackables/issues/1)
