@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.1.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.2.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -21,6 +21,7 @@
 1 Resin Brick Block -> 4 Resin Bricks | ![image](https://i.imgur.com/DoiR7cT.png) | -
 1 Sandstone → 4 Sand | ![image](https://i.imgur.com/ecqMu7W.png) | Also works with Red Sandstone
 1 Smooth Sandstone → 1 Sandstone | ![image](https://i.imgur.com/orxDxYu.png) | Also works with Smooth Red Sandstone
+1 Snow Block → 4 Snowballs | ![image](https://i.imgur.com/UBcXrMU.png) | Suggestion - [#5](https://github.com/Classic36-Media/Better-Unpackables/issues/5)
 9 Stone -> 9 Cobblestone | ![image](https://i.imgur.com/W0BsMUE.png) | -
 1 Tall Dry Grass → 2 Short Dry Grass | ![image](https://i.imgur.com/fWgSbL2.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables).
 1 Tall Grass → 2 Short Grass | ![image](https://i.imgur.com/jpfzJbz.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables).
