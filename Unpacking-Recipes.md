@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.2.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.3.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -11,10 +11,12 @@
 1 Clay Block -> 4 Clay Balls | ![image](https://i.imgur.com/lJgRSVz.png) | -
 1 Cut Sandstone → 4 Sandstone | ![image](https://i.imgur.com/7WpcwtB.png) | Also works with Cut Red Sandstone
 9 Deepslate -> 9 Cobbled Deepslate | ![image](https://i.imgur.com/RPojUPe.png) | -
+1 Dripstone Block -> 4 Pointed Dripstone | ![image](https://i.imgur.com/9T62JTS.png) | -
 1 Glowstone Block -> 4 Glowstone Dust | ![image](https://i.imgur.com/L3qq4iA.png) | -
 1 Honeycomb Block → 4 Honeycomb | ![image](https://i.imgur.com/foE6Luc.png) | -
 1 Large Fern → 2 Ferns | ![image](https://i.imgur.com/yssRGUK.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables).
 1 Melon → 4 Melon Slices | ![image](https://i.imgur.com/dDfhcAo.png) | -
+1 Music Disc 5 → 9 Disc Fragments | ![image](https://i.imgur.com/P0OigHB.png) | -
 1 Nether Brick Block -> 4 Nether Bricks | ![image](https://i.imgur.com/pwzdd8B.png) | -
 1 Packed Ice -> 9 Ice | ![image](https://i.imgur.com/VHBdwNO.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
 1 Quartz Block → 4 Nether Quartz | ![image](https://i.imgur.com/ycWim0G.png) | Suggestion - [#2](https://github.com/Classic36-Media/Better-Unpackables/issues/2)
