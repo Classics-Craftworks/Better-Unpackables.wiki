@@ -1,6 +1,7 @@
 ## 1.21
 | Minecraft Version | Better Unpackables Version |
 | :--: | :--: |
+| 1.21.5 - 1.21.7 | [v2.3.0-beta1](https://github.com/Classic36-Media/Better-Uncraftables/releases/tag/v2.3.0-beta1) |
 | **1.21.5 - 1.21.7** | [**v2.2.0**](https://github.com/Classic36-Media/Better-Uncraftables/releases/tag/v2.2.0) |
 | 1.21.7-rc1 - 1.21.7-rc2 | [v2.2.0-pre1](https://github.com/Classic36-Media/Better-Uncraftables/releases/tag/v2.2.0-pre1) |
 | 1.21.5 - 1.21.6 | [v2.1.0](https://github.com/Classic36-Media/Better-Uncraftables/releases/tag/v2.1.0) |
