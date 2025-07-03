@@ -1,4 +1,4 @@
-Are there recipes in Better Unpackables that you don't want? No problem! Follow these steps to make Better Unpackables suit your needs:
+Are there recipes in Better Unpackables that don’t interest you? No problem! Follow these steps to tailor Better Unpackables to your needs:
 
 ## Data Pack
 
