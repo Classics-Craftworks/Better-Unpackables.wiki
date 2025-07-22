@@ -13,8 +13,10 @@
 9 Deepslate -> 9 Cobbled Deepslate | ![image](https://i.imgur.com/RPojUPe.png) | -
 1 Dripstone Block -> 4 Pointed Dripstone | ![image](https://i.imgur.com/9T62JTS.png) | -
 1 Glowstone Block -> 4 Glowstone Dust | ![image](https://i.imgur.com/L3qq4iA.png) | -
+1 Heavy Weighted Pressure Plate → 2 Iron Ingots | ![image](https://i.imgur.com/3dl1yKK.png) | -
 1 Honeycomb Block → 4 Honeycomb | ![image](https://i.imgur.com/foE6Luc.png) | -
 1 Large Fern → 2 Ferns | ![image](https://i.imgur.com/yssRGUK.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables).
+1 Light Weighted Pressure Plate → 2 Gold Ingots | ![image](https://i.imgur.com/7XtxIRI.png) | -
 1 Melon → 4 Melon Slices | ![image](https://i.imgur.com/dDfhcAo.png) | -
 1 Music Disc 5 → 9 Disc Fragments | ![image](https://i.imgur.com/P0OigHB.png) | -
 1 Nether Brick Block -> 4 Nether Bricks | ![image](https://i.imgur.com/pwzdd8B.png) | -
