@@ -16,8 +16,10 @@ Are there recipes in Better Unpackables that don’t interest you? No problem! F
 
 1. Extract the `BetterUnpackables.jar` file using a program such as WinRAR or 7-Zip
 2. Open the extracted folder
-3. Open `data/unpacking` folder
-4. Locate the recipe(s) you want to remove
+3. Open `data` folder
+4. Locate the recipe(s) you want to remove:
+   - `unpacking` folder = most recipes added by the mod
+   - `functional/pressure_plates` folder = unpacking recipes for pressure plates
 5. Delete the relevant `.json` file(s) of the recipes you want to remove
 6. Return back to the root of the extracted folder (contains the `data` folder, `pack.png` & `pack.mcmeta`)
 7. Compress all of the files into a `.zip` archive using your program of choice
