@@ -21,12 +21,14 @@
 1 Music Disc 5 → 9 Disc Fragments | ![image](https://i.imgur.com/P0OigHB.png) | -
 1 Nether Brick Block -> 4 Nether Bricks | ![image](https://i.imgur.com/pwzdd8B.png) | -
 1 Packed Ice -> 9 Ice | ![image](https://i.imgur.com/VHBdwNO.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
+1 Polished Blackstone Pressure Plate -> 2 Polished Blackstone | ![image](https://i.imgur.com/Pwq9fEX.png) | -
 1 Quartz Block → 4 Nether Quartz | ![image](https://i.imgur.com/ycWim0G.png) | Suggestion - [#2](https://github.com/Classic36-Media/Better-Unpackables/issues/2)
 1 Resin Brick Block -> 4 Resin Bricks | ![image](https://i.imgur.com/DoiR7cT.png) | -
 1 Sandstone → 4 Sand | ![image](https://i.imgur.com/ecqMu7W.png) | Also works with Red Sandstone
 1 Smooth Sandstone → 1 Sandstone | ![image](https://i.imgur.com/orxDxYu.png) | Also works with Smooth Red Sandstone
 1 Snow Block → 4 Snowballs | ![image](https://i.imgur.com/UBcXrMU.png) | Suggestion - [#5](https://github.com/Classic36-Media/Better-Unpackables/issues/5)
 9 Stone -> 9 Cobblestone | ![image](https://i.imgur.com/W0BsMUE.png) | -
+1 Stone Pressure Plate -> 2 Stone | ![image](https://i.imgur.com/rIFonDy.png) | -
 1 Tall Dry Grass → 2 Short Dry Grass | ![image](https://i.imgur.com/fWgSbL2.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables).
 1 Tall Grass → 2 Short Grass | ![image](https://i.imgur.com/jpfzJbz.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables).
 1 Wool → 4 String | ![image](https://i.imgur.com/i2F1zMD.png) | Works with any wool colour! Suggestion - [#1](https://github.com/Classic36-Media/Better-Unpackables/issues/1) (From [Vanilla Tweaks](https://vanillatweaks.net/))
