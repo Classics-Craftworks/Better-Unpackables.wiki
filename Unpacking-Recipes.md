@@ -31,4 +31,5 @@
 1 Stone Pressure Plate -> 2 Stone | ![image](https://i.imgur.com/rIFonDy.png) | -
 1 Tall Dry Grass → 2 Short Dry Grass | ![image](https://i.imgur.com/fWgSbL2.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables).
 1 Tall Grass → 2 Short Grass | ![image](https://i.imgur.com/jpfzJbz.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classic36-Media/Better-Craftables).
+1 Wooden Pressure Plate → 2 Wooden Planks | ![image](https://i.imgur.com/OhVqmHc.png) | Works with any wood type!
 1 Wool → 4 String | ![image](https://i.imgur.com/i2F1zMD.png) | Works with any wool colour! Suggestion - [#1](https://github.com/Classic36-Media/Better-Unpackables/issues/1) (From [Vanilla Tweaks](https://vanillatweaks.net/))
