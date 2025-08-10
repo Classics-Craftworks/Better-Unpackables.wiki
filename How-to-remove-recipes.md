@@ -7,7 +7,7 @@ Are there recipes in Better Unpackables that don’t interest you? No problem! F
 3. Open `data` folder
 4. Locate the recipe(s) you want to remove:
    - `unpacking` folder = most recipes added by the pack
-   - `functional/pressure_plates` folder = unpacking recipes for pressure plates
+   - `functional` folder = unpacking recipes for functional blocks such as pressure plates
 5. Delete the relevant `.json` file(s) of the recipes you want to remove
 6. Return back to the root of the extracted folder (contains the `data` folder, `pack.png` & `pack.mcmeta`)
 7. Compress all of the files into a `.zip` archive using your program of choice
@@ -19,7 +19,7 @@ Are there recipes in Better Unpackables that don’t interest you? No problem! F
 3. Open `data` folder
 4. Locate the recipe(s) you want to remove:
    - `unpacking` folder = most recipes added by the mod
-   - `functional/pressure_plates` folder = unpacking recipes for pressure plates
+   - `functional` folder = unpacking recipes for functional blocks such as pressure plates
 5. Delete the relevant `.json` file(s) of the recipes you want to remove
 6. Return back to the root of the extracted folder (contains the `data` folder, `pack.png` & `pack.mcmeta`)
 7. Compress all of the files into a `.zip` archive using your program of choice
