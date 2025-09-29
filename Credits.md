@@ -1,6 +1,6 @@
 A list of everyone who has contributed to Better Unpackables as of v2.3.0.
 
-Have your own ideas to improve Better Unpackables? [Let us know!](https://github.com/Classic36-Media/Better-Unpackables/issues/new/choose)
+Have your own ideas to improve Better Unpackables? [Let us know!](https://github.com/Classics-Craftworks/Better-Unpackables/issues/new/choose)
 
 ***
 
@@ -11,10 +11,10 @@ Have your own ideas to improve Better Unpackables? [Let us know!](https://github
 
 ### Accepted Suggestions
 * babarsc (GitHub)
-   - [Wool to String recipe](https://github.com/Classic36-Media/Better-Unpackables/issues/1)
+   - [Wool to String recipe](https://github.com/Classics-Craftworks/Better-Unpackables/issues/1)
 
 * trzejos (GitHub)
-   - [Quartz Block to Nether Quartz recipe](https://github.com/Classic36-Media/Better-Unpackables/issues/2)
+   - [Quartz Block to Nether Quartz recipe](https://github.com/Classics-Craftworks/Better-Unpackables/issues/2)
 
 * TheDarkPanther (GitHub)
-   - [Snow Block to Snowball recipe](https://github.com/Classic36-Media/Better-Unpackables/issues/5)
+   - [Snow Block to Snowball recipe](https://github.com/Classics-Craftworks/Better-Unpackables/issues/5)
