@@ -3,6 +3,7 @@
 ### 1.21.9
 | Minecraft Version | Better Unpackables Version |
 | :--: | :--: |
+| **1.21.9** | [**v3.0.0**](https://modrinth.com/datapack/better-unpackables/version/v3.0.0) |
 | 1.21.9-pre2 - 1.21.9-rc1 | [v3.0.0-pre4](https://modrinth.com/datapack/better-unpackables/version/v3.0.0-pre4) |
 | 25w36a - 1.21.9-pre1 | [v3.0.0-pre3](https://modrinth.com/datapack/better-unpackables/version/v3.0.0-pre3) |
 | 25w35a | [v3.0.0-pre1](https://modrinth.com/datapack/better-unpackables/version/v3.0.0-pre1) |
