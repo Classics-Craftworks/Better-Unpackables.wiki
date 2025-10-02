@@ -3,8 +3,7 @@ Are there recipes in Better Unpackables that don’t interest you? No problem! F
 # Method 1 - Filter Data Pack
 
 **1. Create a folder** 
-   1. Create a new folder in your Minecraft world's `datapacks` folder or modpack project.
-   Example: `/datapacks/disable_recipes/`
+   1. Create a new folder in your Minecraft world's `datapacks` folder. Example: `/datapacks/disable_recipes/`
 
 **2. Create a `pack.mcmeta` file**
    1. Inside your new datapack folder, create a file called `pack.mcmeta`
