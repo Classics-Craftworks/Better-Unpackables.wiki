@@ -1,6 +1,6 @@
 ## 1.21
 
-### 1.21.9 - 1.21.10
+### 1.21.9 - 1.21.10+
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
 | 1.21.9 - 25w41a | [v3.1.0-beta1](https://modrinth.com/datapack/better-unpackables/version/v3.1.0-beta1) | N/A |
