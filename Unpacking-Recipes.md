@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.0.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v3.1.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -12,6 +12,7 @@
 1 Cut Sandstone → 4 Sandstone | ![image](https://i.imgur.com/7WpcwtB.png) | Also works with Cut Red Sandstone
 9 Deepslate -> 9 Cobbled Deepslate | ![image](https://i.imgur.com/RPojUPe.png) | -
 1 Dripstone Block -> 4 Pointed Dripstone | ![image](https://i.imgur.com/9T62JTS.png) | -
+1 Door -> 2 Crafting Materials | ![image](https://i.postimg.cc/x8245XfS/SCR-20251007-ofii.png) | Works with Iron and Copper Doors
 1 Glowstone Block -> 4 Glowstone Dust | ![image](https://i.imgur.com/L3qq4iA.png) | -
 1 Heavy Weighted Pressure Plate → 2 Iron Ingots | ![image](https://i.imgur.com/3dl1yKK.png) | -
 1 Honeycomb Block → 4 Honeycomb | ![image](https://i.imgur.com/foE6Luc.png) | -
