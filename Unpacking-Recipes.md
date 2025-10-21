@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.1.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v3.1.0-beta4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -26,6 +26,7 @@
 1 Quartz Block → 4 Nether Quartz | ![image](https://i.imgur.com/ycWim0G.png) | Suggestion - [#2](https://github.com/Classics-Craftworks/Better-Unpackables/issues/2)
 1 Resin Brick Block -> 4 Resin Bricks | ![image](https://i.imgur.com/DoiR7cT.png) | -
 1 Sandstone → 4 Sand | ![image](https://i.imgur.com/ecqMu7W.png) | Also works with Red Sandstone
+1 Shelf -> 1 Stripped Log | ![image](https://i.postimg.cc/htWSk3ZF/SCR-20251019-opgv.png) | Works with any wood type!
 1 Smooth Sandstone → 1 Sandstone | ![image](https://i.imgur.com/orxDxYu.png) | Also works with Smooth Red Sandstone
 1 Snow Block → 4 Snowballs | ![image](https://i.imgur.com/UBcXrMU.png) | Suggestion - [#5](https://github.com/Classics-Craftworks/Better-Unpackables/issues/5)
 9 Stone -> 9 Cobblestone | ![image](https://i.imgur.com/W0BsMUE.png) | -
