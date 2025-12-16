@@ -1,3 +1,10 @@
+## 2026
+
+### 26.1
+| Minecraft Version | Data Pack Version | Mod Version |
+| :--: | :--: | :--: |
+| 26.1-snapshot-1 | [v3.2.0-beta1](https://modrinth.com/datapack/better-unpackables/version/v3.2.0-beta1) | N/A |
+
 ## 1.21
 
 ### 1.21.9 - 1.21.11
