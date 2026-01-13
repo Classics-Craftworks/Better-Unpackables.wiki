@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.1.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v3.2.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -19,6 +19,7 @@
 1 Large Fern → 2 Ferns | ![image](https://i.imgur.com/yssRGUK.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Light Weighted Pressure Plate → 2 Gold Ingots | ![image](https://i.imgur.com/7XtxIRI.png) | -
 1 Melon → 4 Melon Slices | ![image](https://i.imgur.com/dDfhcAo.png) | -
+1 Metal Trapdoor -> 4 Ingots | ![image](https://i.postimg.cc/tgkxCbSZ/1.png) | Works with Iron & Copper Trapdoors
 1 Music Disc 5 → 9 Disc Fragments | ![image](https://i.imgur.com/P0OigHB.png) | -
 1 Nether Brick Block -> 4 Nether Bricks | ![image](https://i.imgur.com/pwzdd8B.png) | -
 1 Packed Ice -> 9 Ice | ![image](https://i.imgur.com/VHBdwNO.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
@@ -34,4 +35,5 @@
 1 Tall Dry Grass → 2 Short Dry Grass | ![image](https://i.imgur.com/fWgSbL2.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Tall Grass → 2 Short Grass | ![image](https://i.imgur.com/jpfzJbz.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Wooden Pressure Plate → 2 Wooden Planks | ![image](https://i.imgur.com/OhVqmHc.png) | Works with any wood type!
+1 Wooden Trapdoor → 3 Wooden Planks | ![image](https://i.postimg.cc/vmbnsTzL/3.png) | Works with any wood type!
 1 Wool → 4 String | ![image](https://i.imgur.com/i2F1zMD.png) | Works with any wool colour! Suggestion - [#1](https://github.com/Classics-Craftworks/Better-Unpackables/issues/1) (From [Vanilla Tweaks](https://vanillatweaks.net/))
