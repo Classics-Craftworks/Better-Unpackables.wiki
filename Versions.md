@@ -3,6 +3,7 @@
 ### 26.1
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
+| 26.1 | [v4.0.0-pre.1](https://modrinth.com/datapack/better-unpackables/version/v4.0.0-pre.1) | [**v4.0.0-pre.1+mod**](https://modrinth.com/datapack/better-unpackables/version/v4.0.0-pre.1+mod)
 | **26.1** | [**v3.2.0**](https://modrinth.com/datapack/better-unpackables/version/v3.2.0) | [**v3.2.0+mod**](https://modrinth.com/datapack/better-unpackables/version/v3.2.0+mod)
 | 26.1-snap-1 - 26.1-rc-3 | [v3.2.0-pre4](https://modrinth.com/datapack/better-unpackables/version/v3.2.0-pre4) | N/A |
 
