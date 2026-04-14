@@ -35,7 +35,7 @@ Are there recipes in Better Unpackables that don’t interest you? No problem! F
 ```
 
 `"namespace"` = the namespace where the recipe is registered. In the case of Better Unpackables, these are:
-- `functional:pressure_plates`
+- `functional`
 - `sandstone_unpacking`
 - `unpacking`
 
