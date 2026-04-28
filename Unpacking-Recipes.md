@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.2.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v4.1.0-beta.4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -21,6 +21,7 @@
 1 Light Weighted Pressure Plate → 2 Gold Ingots | ![image](https://i.imgur.com/7XtxIRI.png) | -
 1 Melon → 4 Melon Slices | ![image](https://i.imgur.com/dDfhcAo.png) | -
 1 Metal Trapdoor -> 4 Ingots | ![image](https://i.postimg.cc/tgkxCbSZ/1.png) | Works with Iron & Copper Trapdoors
+1 Minecart -> 5 Iron Ingots | ![image](https://i.postimg.cc/1trC30w8/SCR-20260426-minj.png) | -
 1 Music Disc 5 → 9 Disc Fragments | ![image](https://i.imgur.com/P0OigHB.png) | -
 1 Nether Brick Block -> 4 Nether Bricks | ![image](https://i.imgur.com/pwzdd8B.png) | -
 1 Packed Ice -> 9 Ice | ![image](https://i.imgur.com/VHBdwNO.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
@@ -33,6 +34,7 @@
 1 Snow Block → 4 Snowballs | ![image](https://i.imgur.com/UBcXrMU.png) | Suggestion - [#5](https://github.com/Classics-Craftworks/Better-Unpackables/issues/5)
 9 Stone -> 9 Cobblestone | ![image](https://i.imgur.com/W0BsMUE.png) | -
 1 Stone Pressure Plate -> 2 Stone | ![image](https://i.imgur.com/rIFonDy.png) | -
+1 Sulfur -> 4 Sulfur Spikes | ![image](https://i.postimg.cc/T2mfW8x0/SCR-20260414-qdnz.png) | -
 1 Tall Dry Grass → 2 Short Dry Grass | ![image](https://i.imgur.com/fWgSbL2.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Tall Grass → 2 Short Grass | ![image](https://i.imgur.com/jpfzJbz.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Wooden Pressure Plate → 2 Wooden Planks | ![image](https://i.imgur.com/OhVqmHc.png) | Works with any wood type!
