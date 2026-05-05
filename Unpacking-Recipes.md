@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.1.0-beta.4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v4.1.0-beta.5. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -6,6 +6,7 @@
 | :--: | :--: | :--: |
 1 Amethyst Block -> 4 Amethyst Shards | ![image](https://i.imgur.com/wMLqMer.png) | -
 1 Blue Ice -> 9 Packed Ice | ![image](https://i.imgur.com/8JC03Xj.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
+1 Boat -> 5 Wooden Planks | ![image](https://i.postimg.cc/1R0fDHLW/SCR-20260503-tppu.png) | Works with all wood types
 1 Brick Block -> 4 Bricks | ![image](https://i.imgur.com/cDszGl6.png) | -
 1 Button -> 1 Material | ![image](https://i.postimg.cc/wj26WNQv/SCR-20260118-obgd.jpg) | Works with Stone, Polished Blackstone and all Wooden buttons
 1 Chiseled Sandstone → 2 Sandstone Slabs | ![image](https://i.imgur.com/skAe2fm.png) | Also works with Chiseled Red Sandstone
