@@ -2,23 +2,21 @@ Welcome to the Better Unpackables wiki!
 
 ## Recipes
 
-Here you can find a list of all recipes provided by the data pack & mod.
-
-* [Unpacking Recipes](https://github.com/Classics-Craftworks/Better-Unpackables/wiki/Unpacking-Recipes)
+Better Unpackables adds over 40 recipes to the game. A list of all recipes can be found [here](https://github.com/Classics-Craftworks/Better-Unpackables/wiki/Unpacking-Recipes)
 
 Are there recipes in Better Unpackables that don’t interest you? No problem! Follow [these steps](https://github.com/Classics-Craftworks/Better-Unpackables/wiki/How-to-remove-recipes) to tailor Better Unpackables to your needs.
 
 ## Versions
 
-Here you can find a list of all previous versions of the data pack & mod.
+Better Unpackables has versions for most Minecraft releases, going back to Minecraft 1.21.2. A list of these older versions can be found [here](https://github.com/Classics-Craftworks/Better-Unpackables/wiki/Versions).
 
-* [Versions](https://github.com/Classics-Craftworks/Better-Unpackables/wiki/Versions)
+Please note that older versions will not have every recipe you see in more recent releases, and support will not be provided for these versions.
 
-## Credits & Contributors
+## Contributions
 
-Here you can find a list of everyone who has contributed to Better Unpackables.
+Before suggesting recipes for Better Unpackables, please take a read of our [Rejected Suggestions list](https://github.com/Classics-Craftworks/Better-Unpackables/wiki/Rejected-Suggestions) - your idea might already be covered there!
 
-* [Credits](https://github.com/Classics-Craftworks/Better-Uncraftables/wiki/Credits)
+Various recipes were suggested by users, or taken from other data packs. [A full list of contributors can be found here](https://github.com/Classics-Craftworks/Better-Uncraftables/wiki/Credits).
 
 ***
 
