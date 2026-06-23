@@ -1,6 +1,6 @@
 ## 2026
 
-### 26.1 - 26.2
+### 26.1 - 26.3
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
 | 26.1 - 26.3-snap-1 | [v4.2.0-beta.1](https://modrinth.com/datapack/better-unpackables/version/v4.2.0-beta.1) | N/A
