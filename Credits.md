@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Unpackables as of v4.1.0.
+A list of everyone who has contributed to Better Unpackables as of v4.2.0-beta.3.
 
 Have your own ideas to improve Better Unpackables? [Let us know!](https://github.com/Classics-Craftworks/Better-Unpackables/issues/new/choose)
 
@@ -8,6 +8,7 @@ Have your own ideas to improve Better Unpackables? [Let us know!](https://github
 * [Vanilla Tweaks](https://vanillatweaks.net)
    - Unpackable Wool
    - Unpackable Ice
+   - Back to Blocks (Stairs & Slabs)
 
 ### Accepted Suggestions
 * babarsc (GitHub)
@@ -18,3 +19,6 @@ Have your own ideas to improve Better Unpackables? [Let us know!](https://github
 
 * TheDarkPanther (GitHub)
    - [Snow Block to Snowball recipe](https://github.com/Classics-Craftworks/Better-Unpackables/issues/5)
+
+* CellAgglomerate (GitHub)
+   - [Slabs, Stairs & Walls back into blocks](https://github.com/Classics-Craftworks/Better-Unpackables/issues/9)
