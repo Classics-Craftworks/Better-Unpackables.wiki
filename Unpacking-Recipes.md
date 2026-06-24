@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.2.0-beta.1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v4.2.0-beta.3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -46,7 +46,10 @@
 1 Minecart -> 5 Iron Ingots | ![image](https://i.postimg.cc/1trC30w8/SCR-20260426-minj.png) | -
 1 Music Disc 5 → 9 Disc Fragments | ![image](https://i.imgur.com/P0OigHB.png) | -
 1 Shelf -> 1 Stripped Log | ![image](https://i.postimg.cc/htWSk3ZF/SCR-20251019-opgv.png) | Works with any wood type!
+2 Slabs -> 1 Block | ![image](https://i.postimg.cc/bvrnV6bC/SCR-20260624-lcjw.png) | Works with almost any slab! (Wool Slabs coming soon!) Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Unpackables/issues/9). From [Vanilla Tweaks](https://vanillatweaks.net/)
+4 Stairs -> 3 Blocks | ![image](https://i.postimg.cc/wBMN4WJ0/SCR-20260624-lcqo.png) | Works with almost any stair! (Wool Stairs coming soon!) Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Unpackables/issues/9). From [Vanilla Tweaks](https://vanillatweaks.net/)
 1 Tall Dry Grass → 2 Short Dry Grass | ![image](https://i.imgur.com/fWgSbL2.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Tall Grass → 2 Short Grass | ![image](https://i.imgur.com/jpfzJbz.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
+3 Walls -> 3 Blocks | ![image](https://i.postimg.cc/N0FXCNTN/SCR-20260624-lcvg.png) | Works with any wall! Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Unpackables/issues/9)
 1 Wooden Pressure Plate → 2 Wooden Planks | ![image](https://i.imgur.com/OhVqmHc.png) | Works with any wood type!
 1 Wooden Trapdoor → 3 Wooden Planks | ![image](https://i.postimg.cc/vmbnsTzL/3.png) | Works with any wood type!
