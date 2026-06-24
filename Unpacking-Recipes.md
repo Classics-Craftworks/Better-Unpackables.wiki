@@ -36,7 +36,7 @@
 
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
-1 Boat -> 5 Wooden Planks | ![image](https://i.postimg.cc/1R0fDHLW/SCR-20260503-tppu.png) | Works with all wood types
+1 Boat -> 5 Wooden Planks | ![image](https://i.postimg.cc/1R0fDHLW/SCR-20260503-tppu.png) | Works with any wood type!
 1 Button -> 1 Material | ![image](https://i.postimg.cc/wj26WNQv/SCR-20260118-obgd.jpg) | Works with Stone, Polished Blackstone and all Wooden buttons
 1 Door -> 2 Crafting Materials | ![image](https://i.postimg.cc/x8245XfS/SCR-20251007-ofii.png) | Works with Iron, Copper and all Wooden Doors
 1 Heavy Weighted Pressure Plate → 2 Iron Ingots | ![image](https://i.imgur.com/3dl1yKK.png) | -
