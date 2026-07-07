@@ -1,9 +1,14 @@
 ## 2026
 
-### 26.1 - 26.3
+### 26.3
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| 26.1 - 26.3-snap-3 | [v4.3.0-beta.3](https://modrinth.com/datapack/better-unpackables/version/v4.3.0-beta.3) | N/A
+| 26.3-snap-3 | [v4.3.0-beta.3](https://modrinth.com/datapack/better-unpackables/version/v4.3.0-beta.3) | N/A
+| 26.3-snap-1 - 26.3-snap-2 | [v4.3.0-beta.2](https://modrinth.com/datapack/better-unpackables/version/v4.3.0-beta.2) | N/A
+
+### 26.1 - 26.2
+| Minecraft Version | Data Pack Version | Mod Version |
+| :--: | :--: | :--: |
 | **26.1 - 26.2** | [**v4.2.0**](https://modrinth.com/datapack/better-unpackables/version/v4.2.0) | [**v4.2.0+mod**](https://modrinth.com/datapack/better-unpackables/version/v4.2.0+mod)
 | 26.1-snap-1 - 26.1-rc-3 | [v3.2.0-pre4](https://modrinth.com/datapack/better-unpackables/version/v3.2.0-pre4) | N/A |
 
