@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.2.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v4.3.0-beta.3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -19,14 +19,12 @@
 1 Melon → 4 Melon Slices | ![image](https://i.imgur.com/dDfhcAo.png) | -
 1 Nether Brick Block -> 4 Nether Bricks | ![image](https://i.imgur.com/pwzdd8B.png) | -
 1 Packed Ice -> 9 Ice | ![image](https://i.imgur.com/VHBdwNO.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
-1 Polished Blackstone Pressure Plate -> 2 Polished Blackstone | ![image](https://i.imgur.com/Pwq9fEX.png) | -
 1 Quartz Block → 4 Nether Quartz | ![image](https://i.imgur.com/ycWim0G.png) | Suggestion - [#2](https://github.com/Classics-Craftworks/Better-Unpackables/issues/2)
 1 Resin Brick Block -> 4 Resin Bricks | ![image](https://i.imgur.com/DoiR7cT.png) | -
 1 Sandstone → 4 Sand | ![image](https://i.imgur.com/ecqMu7W.png) | Also works with Red Sandstone
 1 Smooth Sandstone → 1 Sandstone | ![image](https://i.imgur.com/orxDxYu.png) | Also works with Smooth Red Sandstone
 1 Snow Block → 4 Snowballs | ![image](https://i.imgur.com/UBcXrMU.png) | Suggestion - [#5](https://github.com/Classics-Craftworks/Better-Unpackables/issues/5)
 9 Stone -> 9 Cobblestone | ![image](https://i.imgur.com/W0BsMUE.png) | -
-1 Stone Pressure Plate -> 2 Stone | ![image](https://i.imgur.com/rIFonDy.png) | -
 1 Sulfur -> 4 Sulfur Spikes | ![image](https://i.postimg.cc/T2mfW8x0/SCR-20260414-qdnz.png) | -
 1 Wool → 4 String | ![image](https://i.imgur.com/i2F1zMD.png) | Works with any wool colour! Suggestion - [#1](https://github.com/Classics-Craftworks/Better-Unpackables/issues/1) (From [Vanilla Tweaks](https://vanillatweaks.net/))
 
@@ -38,6 +36,7 @@
 | :--: | :--: | :--: |
 1 Boat -> 5 Wooden Planks | ![image](https://i.postimg.cc/1R0fDHLW/SCR-20260503-tppu.png) | Works with any wood type!
 1 Button -> 1 Material | ![image](https://i.postimg.cc/wj26WNQv/SCR-20260118-obgd.jpg) | Works with Stone, Polished Blackstone and all Wooden buttons
+1 Cushion -> 3 Wool Slabs | ![image](https://i.postimg.cc/mg3kMJ7f/SCR-20260707-pirw.png) (Shapeless) | Works with any colour
 1 Door -> 2 Crafting Materials | ![image](https://i.postimg.cc/x8245XfS/SCR-20251007-ofii.png) | Works with Iron, Copper and all Wooden Doors
 1 Heavy Weighted Pressure Plate → 2 Iron Ingots | ![image](https://i.imgur.com/3dl1yKK.png) | -
 1 Large Fern → 2 Ferns | ![image](https://i.imgur.com/yssRGUK.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
@@ -45,9 +44,12 @@
 1 Metal Trapdoor -> 4 Ingots | ![image](https://i.postimg.cc/tgkxCbSZ/1.png) | Works with Iron & Copper Trapdoors
 1 Minecart -> 5 Iron Ingots | ![image](https://i.postimg.cc/1trC30w8/SCR-20260426-minj.png) | -
 1 Music Disc 5 → 9 Disc Fragments | ![image](https://i.imgur.com/P0OigHB.png) | -
+1 Polished Blackstone Pressure Plate -> 2 Polished Blackstone | ![image](https://i.imgur.com/Pwq9fEX.png) | -
 1 Shelf -> 1 Stripped Log | ![image](https://i.postimg.cc/htWSk3ZF/SCR-20251019-opgv.png) | Works with any wood type!
 2 Slabs -> 1 Block | ![image](https://i.postimg.cc/bvrnV6bC/SCR-20260624-lcjw.png) | Works with almost any slab! Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Unpackables/issues/9). From [Vanilla Tweaks](https://vanillatweaks.net/)
 4 Stairs -> 3 Blocks | ![image](https://i.postimg.cc/wBMN4WJ0/SCR-20260624-lcqo.png) (Shapeless) | Works with almost any stair! Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Unpackables/issues/9). From [Vanilla Tweaks](https://vanillatweaks.net/)
+1 Stone Pressure Plate -> 2 Stone | ![image](https://i.imgur.com/rIFonDy.png) | -
+4 Straw Beds -> 3 Hay Bales | ![image](https://i.postimg.cc/SxLR83CH/SCR-20260707-pixg.png) (Shapeless) | -
 1 Tall Dry Grass → 2 Short Dry Grass | ![image](https://i.imgur.com/fWgSbL2.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Tall Grass → 2 Short Grass | ![image](https://i.imgur.com/jpfzJbz.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 3 Walls -> 3 Blocks | ![image](https://i.postimg.cc/N0FXCNTN/SCR-20260624-lcvg.png) (Shapeless) | Works with any wall! Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Unpackables/issues/9)
