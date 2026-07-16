@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Unpackables as of v4.2.0-beta.3.
+A list of everyone who has contributed to Better Unpackables as of v4.3.0.
 
 Have your own ideas to improve Better Unpackables? [Let us know!](https://github.com/Classics-Craftworks/Better-Unpackables/issues/new/choose)
 
