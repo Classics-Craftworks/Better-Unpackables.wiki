@@ -3,7 +3,7 @@
 ### 26.3
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| 26.3-snap-7 - 26.3-snap-9 | [v5.0.0-pre.3](https://modrinth.com/datapack/better-unpackables/version/v5.0.0-pre.3) | N/A
+| 26.3-snap-7 - 26.3-snap-10 | [v5.0.0-pre.4](https://modrinth.com/datapack/better-unpackables/version/v5.0.0-pre.4) | N/A
 | 26.3-snap-4 - 26.3-snap-6 | [v5.0.0-beta.3](https://modrinth.com/datapack/better-unpackables/version/v5.0.0-beta.3) | N/A
 | 26.3-snap-3 | [v4.3.0-beta.3](https://modrinth.com/datapack/better-unpackables/version/v4.3.0-beta.3) | N/A
 | 26.3-snap-1 - 26.3-snap-2 | [v4.3.0-beta.2](https://modrinth.com/datapack/better-unpackables/version/v4.3.0-beta.2) | N/A
