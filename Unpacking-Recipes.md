@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v5.1.0-beta.3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v5.1.0-beta.4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -12,7 +12,7 @@
 1 Brittle Ice -> 4 Icicles | ![image](https://i.postimg.cc/W15Z0GGv/SCR-20261013-nyoy.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Chiseled Sandstone → 2 Sandstone Slabs | ![image](https://i.imgur.com/skAe2fm.png) | Also works with Chiseled Red Sandstone
 1 Clay Block -> 4 Clay Balls | ![image](https://i.imgur.com/lJgRSVz.png) | -
-1 Cut Sandstone → 4 Sandstone | ![image](https://i.imgur.com/7WpcwtB.png) | Also works with Cut Red Sandstone
+1 Cut Sandstone → 1 Sandstone | ![image](https://i.postimg.cc/k4yDd8nr/SCR-20261013-pgxu.png) | Also works with Cut Red Sandstone
 9 Deepslate -> 9 Cobbled Deepslate | ![image](https://i.imgur.com/RPojUPe.png) | -
 1 Dripstone Block -> 4 Pointed Dripstone | ![image](https://i.imgur.com/9T62JTS.png) | -
 1 Glowstone Block -> 4 Glowstone Dust | ![image](https://i.imgur.com/L3qq4iA.png) | -
