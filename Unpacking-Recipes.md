@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v5.1.0-beta.2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v5.1.0-beta.3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -9,6 +9,7 @@
 1 Amethyst Block -> 4 Amethyst Shards | ![image](https://i.imgur.com/wMLqMer.png) | -
 1 Blue Ice -> 9 Packed Ice | ![image](https://i.imgur.com/8JC03Xj.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
 1 Brick Block -> 4 Bricks | ![image](https://i.imgur.com/cDszGl6.png) | -
+1 Brittle Ice -> 4 Icicles | ![image](https://i.postimg.cc/W15Z0GGv/SCR-20261013-nyoy.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Chiseled Sandstone → 2 Sandstone Slabs | ![image](https://i.imgur.com/skAe2fm.png) | Also works with Chiseled Red Sandstone
 1 Clay Block -> 4 Clay Balls | ![image](https://i.imgur.com/lJgRSVz.png) | -
 1 Cut Sandstone → 4 Sandstone | ![image](https://i.imgur.com/7WpcwtB.png) | Also works with Cut Red Sandstone
@@ -16,8 +17,7 @@
 1 Dripstone Block -> 4 Pointed Dripstone | ![image](https://i.imgur.com/9T62JTS.png) | -
 1 Glowstone Block -> 4 Glowstone Dust | ![image](https://i.imgur.com/L3qq4iA.png) | -
 1 Honeycomb Block → 4 Honeycomb | ![image](https://i.imgur.com/foE6Luc.png) | -
-1 Ice -> 4 Icicles | ![image](https://i.postimg.cc/k4hxwBW1/SCR-20261006-piyq.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
-2 Ice -> 4 Ice Crystals | ![image](https://i.postimg.cc/LX0zvnjQ/SCR-20261006-piuo.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
+1 Ice -> 4 Ice Crystals | ![image](https://i.postimg.cc/y8LR0mmq/SCR-20261013-nytk.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Melon → 4 Melon Slices | ![image](https://i.imgur.com/dDfhcAo.png) | -
 1 Nether Brick Block -> 4 Nether Bricks | ![image](https://i.imgur.com/pwzdd8B.png) | -
 1 Packed Ice -> 9 Ice | ![image](https://i.imgur.com/VHBdwNO.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
