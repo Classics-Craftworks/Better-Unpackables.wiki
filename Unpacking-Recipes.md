@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v5.1.0-beta.4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v5.1.0-beta.5. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -17,7 +17,7 @@
 1 Dripstone Block -> 4 Pointed Dripstone | ![image](https://i.imgur.com/9T62JTS.png) | -
 1 Glowstone Block -> 4 Glowstone Dust | ![image](https://i.imgur.com/L3qq4iA.png) | -
 1 Honeycomb Block → 4 Honeycomb | ![image](https://i.imgur.com/foE6Luc.png) | -
-1 Ice -> 4 Ice Crystals | ![image](https://i.postimg.cc/y8LR0mmq/SCR-20261013-nytk.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
+1 Ice -> 2 Ice Crystals | ![image](https://i.postimg.cc/c4gqp4jQ/SCR-20261018-kvwk.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
 1 Melon → 4 Melon Slices | ![image](https://i.imgur.com/dDfhcAo.png) | -
 1 Nether Brick Block -> 4 Nether Bricks | ![image](https://i.imgur.com/pwzdd8B.png) | -
 1 Packed Ice -> 9 Ice | ![image](https://i.imgur.com/VHBdwNO.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
