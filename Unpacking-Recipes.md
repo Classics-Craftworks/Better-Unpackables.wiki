@@ -7,7 +7,7 @@
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
 1 Amethyst Block → 4 Amethyst Shards | ![image](https://i.imgur.com/wMLqMer.png) | -
-2 Bamboo Blocks → 18 Bamboo | ![image](https://i.postimg.cc/vmxdHt0J/SCR-20261221-qcrv.png) | Also works with Stripped Bamboo Blocks
+2 Bamboo Blocks → 18 Bamboo | ![image](https://i.postimg.cc/vmxdHt0J/SCR-20261221-qcrv.png) (Shapeless) | Also works with Stripped Bamboo Blocks
 1 Blue Ice → 9 Packed Ice | ![image](https://i.imgur.com/8JC03Xj.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
 1 Brick Block → 4 Bricks | ![image](https://i.imgur.com/cDszGl6.png) | -
 1 Brittle Ice → 4 Icicles | ![image](https://i.postimg.cc/W15Z0GGv/SCR-20261013-nyoy.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
