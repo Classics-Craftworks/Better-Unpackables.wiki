@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v5.2.0-beta.1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v5.2.0-beta.2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -52,7 +52,7 @@
 1 Polished Blackstone Pressure Plate → 2 Polished Blackstone | ![image](https://i.imgur.com/Pwq9fEX.png) | -
 1 Shelf → 1 Stripped Log | ![image](https://i.postimg.cc/htWSk3ZF/SCR-20251019-opgv.png) | Works with any wood type
 2 Slabs → 1 Block | ![image](https://i.postimg.cc/bvrnV6bC/SCR-20260624-lcjw.png) | Works with almost any slab! Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Unpackables/issues/9). From [Vanilla Tweaks](https://vanillatweaks.net/)
-4 Stairs → 3 Blocks | ![image](https://i.postimg.cc/wBMN4WJ0/SCR-20260624-lcqo.png) (Shapeless) | Works with almost any stair! Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Unpackables/issues/9). From [Vanilla Tweaks](https://vanillatweaks.net/)
+4 Stairs → 4 Blocks | ![image](https://i.postimg.cc/sgq7sxZw/SCR-20261222-llsf.png) (Shapeless) | Works with almost any stair! Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Unpackables/issues/9). From [Vanilla Tweaks](https://vanillatweaks.net/)
 1 Stone Pressure Plate → 2 Stone | ![image](https://i.imgur.com/rIFonDy.png) | -
 4 Straw Beds → 3 Hay Bales | ![image](https://i.postimg.cc/SxLR83CH/SCR-20260707-pixg.png) (Shapeless) | -
 1 Tall Dry Grass → 2 Short Dry Grass | ![image](https://i.imgur.com/fWgSbL2.png) | The inverse of this recipe is available in [Better Craftables](https://github.com/Classics-Craftworks/Better-Craftables).
